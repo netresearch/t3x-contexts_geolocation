@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # SPDX-FileCopyrightText: Netresearch DTT GmbH
 
-FROM php:8.5-cli
+FROM php:8.6-cli
 
 # Install system dependencies
 RUN apt-get update && apt-get install -y \
