@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Contributing to TYPO3 Contexts Geolocation Extension
 
 Thank you for your interest in contributing to the TYPO3 Contexts Geolocation extension!
@@ -48,23 +48,23 @@ Use [Conventional Commits](https://www.conventionalcommits.org/):
 
 ## Governance and policies
 
-This extension follows the organisation-wide Netresearch policies:
+This extension follows the organisation-wide Lufox policies:
 
-- [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md):
+- [Governance](https://github.com/lufox-digital/.github/blob/main/GOVERNANCE.md):
   ownership, roles, how decisions are made and conflicts resolved.
-- [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md):
+- [Roadmap](https://github.com/lufox-digital/.github/blob/main/ROADMAP.md):
   planned and excluded work for the next twelve months.
-- [Handling of dependency and code analysis findings](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings):
+- [Handling of dependency and code analysis findings](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings):
   which vulnerability, licence and static-analysis findings must be fixed,
   by when, and how exceptions are recorded.
-- [Secret management](https://github.com/netresearch/.github/blob/main/SECURITY.md#secret-management):
+- [Secret management](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#secret-management):
   where project, CI and release credentials are stored, who may use them,
   and how they are rotated or revoked. The workflows of this repository use
   four secrets: `CODECOV_TOKEN` (coverage upload in `ci.yml`),
   `TYPO3_TER_ACCESS_TOKEN` (TER publishing in `release.yml` and
   `republish.yml`), and `PROJECT_APP_ID` and `PROJECT_APP_PRIVATE_KEY`
   (the merge app of `auto-merge-deps.yml`).
-- [Access roster](https://github.com/netresearch/.github/blob/main/docs/access-roster.md):
+- [Access roster](https://github.com/lufox-digital/.github/blob/main/docs/access-roster.md):
   the people and teams with administrative or write access to this
   repository.
 
@@ -88,7 +88,7 @@ Checks that run on every pull request in this repository:
 
 ## Reporting Issues
 
-Please use [GitHub Issues](https://github.com/netresearch/t3x-contexts_geolocation/issues) to report bugs or request features.
+Please use [GitHub Issues](https://github.com/lufox-digital/t3x-contexts_geolocation/issues) to report bugs or request features.
 
 ## License
 

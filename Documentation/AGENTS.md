@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <!-- Managed by agent: keep sections & order; edit content, not structure. Last updated: 2026-08-19 -->
 
 # AGENTS.md — Documentation/
@@ -92,4 +92,4 @@ and the FlexForm fields (`field_countries`, `field_continents`, `field_latitude`
 
 - TYPO3 documentation guide: https://docs.typo3.org/m/typo3/docs-how-to-document/main/en-us/
 - render-guides: https://github.com/TYPO3-Documentation/render-guides
-- Extension issues: https://github.com/netresearch/t3x-contexts_geolocation/issues
+- Extension issues: https://github.com/lufox-digital/t3x-contexts_geolocation/issues

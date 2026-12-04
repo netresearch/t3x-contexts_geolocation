@@ -1,5 +1,5 @@
 .. SPDX-License-Identifier: CC-BY-4.0
-.. SPDX-FileCopyrightText: Netresearch DTT GmbH
+.. SPDX-FileCopyrightText: Lufox Digital GmbH
 
 .. include:: /Includes.rst.txt
 
@@ -78,7 +78,7 @@ Requirements
 
 - TYPO3 v12.4 LTS or v13.4 LTS.
 - PHP 8.2 or higher.
-- The `contexts <https://github.com/netresearch/t3x-contexts>`__ extension:
+- The `contexts <https://github.com/lufox-digital/t3x-contexts>`__ extension:
   ``^4.0 || ^5.0.1 || dev-main`` with Composer, 4.x or 5.x for installations from TER.
 - MaxMind GeoLite2-City database (free registration required).
 

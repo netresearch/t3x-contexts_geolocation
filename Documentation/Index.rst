@@ -1,5 +1,5 @@
 .. SPDX-License-Identifier: CC-BY-4.0
-.. SPDX-FileCopyrightText: Netresearch DTT GmbH
+.. SPDX-FileCopyrightText: Lufox Digital GmbH
 
 .. include:: /Includes.rst.txt
 
@@ -22,7 +22,7 @@ Contexts: Geolocation
    en
 
 :Author:
-   Netresearch DTT GmbH
+   Lufox Digital GmbH
 
 :License:
    This document is published under the
@@ -83,7 +83,7 @@ Uses MaxMind GeoIP2 for accurate IP-based location detection.
 
 **Credits**
 
-Developed and maintained by `Netresearch DTT GmbH <https://www.netresearch.de/>`__.
+Developed and maintained by `Lufox Digital GmbH <https://www.lufox.de/>`__.
 
 .. Meta Menu
 

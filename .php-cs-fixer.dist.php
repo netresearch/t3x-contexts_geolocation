@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -13,7 +13,7 @@ $createConfig = require __DIR__ . '/.Build/vendor/netresearch/typo3-ci-workflows
 // shared set does not cover (or covers with fewer elements). They are kept
 // because they are stricter; every other rule comes from the shared set.
 return $createConfig(
-    "Copyright (c) 2025-2026 Netresearch DTT GmbH\nSPDX-License-Identifier: AGPL-3.0-or-later",
+    "Copyright (c) 2025-2026 Lufox Digital GmbH\nSPDX-License-Identifier: AGPL-3.0-or-later",
     __DIR__,
     [
         // Strict typing and comparisons
