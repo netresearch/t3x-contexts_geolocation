@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <!-- Managed by agent: keep sections & order; edit content, not structure. Last updated: 2026-08-19 -->
 
 # AGENTS.md
@@ -57,7 +57,7 @@ https://v13.contexts-geolocation.ddev.site/typo3/    # TYPO3 v13 backend
 
 | Workflow | Trigger | Purpose |
 |----------|---------|---------|
-| `ci.yml` | push/PR/merge_group, weekly | Test matrix (PHP 8.2–8.6 × TYPO3 ^12.4/^13.4, MySQL functional tests) via reusable `netresearch/typo3-ci-workflows` |
+| `ci.yml` | push/PR/merge_group, weekly | Test matrix (PHP 8.2–8.6 × TYPO3 ^12.4/^13.4, MySQL functional tests) via reusable `lufox-digital/typo3-ci-workflows` |
 | `checks.yml` | push/PR/merge_group, weekly | Security/quality gate: composer audit, Opengrep, betterleaks, zizmor, CodeQL, license check, Scorecard, dependency review, PR quality (the fuzz job skips: no Fuzz test suite) — gated by `All security checks` |
 | `check-template-drift.yml` | PR, weekly | Keeps `checks.yml` byte-identical to the org template |
 | `harness-verify.yml` | push/PR | Agent-harness consistency (AGENTS.md budget, refs, docs/) |
@@ -124,8 +124,8 @@ Nearest AGENTS.md wins. User prompts override files.
 - [MaxMind GeoIP2 PHP](https://github.com/maxmind/GeoIP2-php)
 - [MaxMind GeoLite2 Free Databases](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data)
 - [TYPO3 Coding Guidelines](https://docs.typo3.org/m/typo3/reference-coreapi/main/en-us/CodingGuidelines/Index.html)
-- [Base Extension](https://github.com/netresearch/t3x-contexts)
-- [GitHub Issues](https://github.com/netresearch/t3x-contexts_geolocation/issues)
+- [Base Extension](https://github.com/lufox-digital/t3x-contexts)
+- [GitHub Issues](https://github.com/lufox-digital/t3x-contexts_geolocation/issues)
 
 ## Commit Signing
 

@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -38,9 +38,9 @@ use function in_array;
  * Configuration:
  * - field_continents: Comma-separated list of continent codes
  *
- * @author Netresearch DTT GmbH
+ * @author Lufox Digital GmbH
  *
- * @see https://www.netresearch.de
+ * @see https://www.lufox.de/
  */
 class ContinentContext extends AbstractGeolocationContext
 {

@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -9,9 +9,9 @@ $EM_CONF[$_EXTKEY] = [
     'title' => 'Contexts: Geolocation',
     'description' => 'Geolocation context types (continent, country, distance) for the contexts extension, using MaxMind GeoIP2 for IP-based location detection.',
     'category' => 'misc',
-    'author' => 'Netresearch DTT GmbH',
+    'author' => 'Lufox Digital GmbH',
     'author_email' => '',
-    'author_company' => 'Netresearch DTT GmbH',
+    'author_company' => 'Lufox Digital GmbH',
     'state' => 'stable',
     'version' => '2.0.0',
     'constraints' => [

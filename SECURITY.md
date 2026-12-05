@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Security Policy
 
 ## Supported Versions
@@ -15,7 +15,7 @@ released 1.0.x versions run on TYPO3 6.2 to 8.7 and receive no fixes.
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability within this extension, please report via [GitHub Security Advisories](https://github.com/netresearch/t3x-contexts_geolocation/security/advisories/new).
+If you discover a security vulnerability within this extension, please report via [GitHub Security Advisories](https://github.com/lufox-digital/t3x-contexts_geolocation/security/advisories/new).
 
 **Please do not report security vulnerabilities through public GitHub issues.**
 

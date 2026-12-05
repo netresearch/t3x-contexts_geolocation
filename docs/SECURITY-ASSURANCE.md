@@ -1,12 +1,12 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Security assurance
 
 This document states what users can expect from `netresearch/contexts-geolocation` in terms of security, which threats the design considers, and where the code counters them. Every claim names the file that implements it. Components and data flow are described in [ARCHITECTURE.md](ARCHITECTURE.md). Vulnerabilities are reported as described in [SECURITY.md](../SECURITY.md).
 
 ## What the extension does, security-wise
 
-The extension adds three context types (country, continent, distance) to the base extension [netresearch/contexts](https://github.com/netresearch/t3x-contexts). For each frontend request that evaluates one of them, it resolves the visitor's IP address to a location in a local MaxMind database and returns whether the location matches the configured values.
+The extension adds three context types (country, continent, distance) to the base extension [netresearch/contexts](https://github.com/lufox-digital/t3x-contexts). For each frontend request that evaluates one of them, it resolves the visitor's IP address to a location in a local MaxMind database and returns whether the location matches the configured values.
 
 - **Data it processes**: the visitor's IP address. `GeoLocationService::getClientIpAddress()` (`Classes/Service/GeoLocationService.php`) takes the client address TYPO3 determines for the request (the `normalizedParams` request attribute, falling back to `REMOTE_ADDR`). TYPO3 reads `X-Forwarded-For` only when `REMOTE_ADDR` is listed in `$GLOBALS['TYPO3_CONF_VARS']['SYS']['reverseProxyIP']`. The database returns country, continent, coordinates, city, postal code and subdivision (`Classes/Adapter/MaxMindGeoIp2Adapter.php`, `Classes/Dto/GeoLocation.php`); the context types use the country code, the continent code or the coordinates.
 - **Where the location data comes from**: a MaxMind GeoLite2 or GeoIP2 City database file (`.mmdb`) on the server, at the path in the environment variable `GEOIP_DATABASE_PATH` (`Configuration/Services.yaml`). The operator downloads and updates it, for example with `geoipupdate` ([README.md](../README.md), `Documentation/Configuration/GeoIP.rst`). The extension opens it read-only through `GeoIp2\Database\Reader` and makes no network requests. The MaxMind account and licence key are used by the operator's download tool; the extension never reads them.

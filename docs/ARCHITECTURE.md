@@ -1,12 +1,12 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Architecture
 
 Agent-oriented component map for `netresearch/contexts-geolocation`. Facts here are verified against the source files listed; when in doubt, the source wins.
 
 ## System Overview
 
-The extension adds geolocation-based context types to the base [netresearch/contexts](https://github.com/netresearch/t3x-contexts) TYPO3 extension. A context type decides per frontend request whether it "matches" (e.g. visitor is in Germany); the base extension uses that to toggle content visibility. Geolocation data comes from a MaxMind GeoIP2 database read through an adapter abstraction.
+The extension adds geolocation-based context types to the base [netresearch/contexts](https://github.com/lufox-digital/t3x-contexts) TYPO3 extension. A context type decides per frontend request whether it "matches" (e.g. visitor is in Germany); the base extension uses that to toggle content visibility. Geolocation data comes from a MaxMind GeoIP2 database read through an adapter abstraction.
 
 ## Components
 
