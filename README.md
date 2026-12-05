@@ -9,7 +9,7 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/lufox-digital/t3x-contexts_geolocation/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/lufox-digital/t3x-contexts_geolocation/actions/workflows/ci.yml)
 [![PHPStan](https://img.shields.io/badge/PHPStan-level%2010-brightgreen?style=flat-square)](https://phpstan.org/)
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/netresearch/t3x-contexts_geolocation/badge?style=flat-square)](https://scorecard.dev/viewer/?uri=github.com/netresearch/t3x-contexts_geolocation)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/lufox-digital/t3x-contexts_geolocation/badge?style=flat-square)](https://scorecard.dev/viewer/?uri=github.com/lufox-digital/t3x-contexts_geolocation)
 [![SLSA 3](https://slsa.dev/images/gh-badge-level3.svg)](https://slsa.dev)
 [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-3.0-4baaaa.svg?style=flat-square)](https://github.com/lufox-digital/t3x-contexts_geolocation/blob/main/CODE_OF_CONDUCT.md)
 
