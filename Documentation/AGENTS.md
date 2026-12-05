@@ -86,7 +86,7 @@ and the FlexForm fields (`field_countries`, `field_continents`, `field_latitude`
 
 - Output directory: `Documentation-GENERATED-temp/`
 - Keep README.md synchronized with docs
-- `Documentation/CLAUDE.md` is a regular file, not a symlink — the docs renderer rejects symlinks
+- No symlinks inside `Documentation/` — the docs renderer rejects them
 
 ## When Stuck
 
